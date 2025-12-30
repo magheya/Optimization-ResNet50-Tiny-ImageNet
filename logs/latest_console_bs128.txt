@@ -1,0 +1,11 @@
+Using device: mps
+Run dir: logs/20251229_125515
+Loading dataset from disk (this causes I/O latency)...
+Dataset Split -> Train: 70000, Val: 20000
+Initializing ResNet50...
+Starting training on mps...
+Epoch [1/1] Finished.
+Duration: 81.37s | Speed: 860.2 img/sec
+Train Acc: 2.58%
+Data time: 2.13s | Compute time: 68.56s
+Total Time: 81.38s

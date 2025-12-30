@@ -1,0 +1,9 @@
+{
+  "epoch": 1,
+  "total_images": 70000,
+  "epoch_duration_s": 82.180906833,
+  "img_per_sec": 851.7793572447084,
+  "train_acc": 2.645714285714286,
+  "data_time_s": 2.2935727590000443,
+  "compute_time_s": 69.21225925300006
+}
